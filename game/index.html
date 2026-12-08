@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Strikers — Merapi FC vs Samudra FC</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #17101f; min-height: 100%;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  body {
+    display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 10px; padding: 18px 0 26px;
+  }
+  #wrap {
+    position: relative; line-height: 0;
+    box-shadow: 0 18px 60px rgba(0,0,0,.65), 0 0 0 1px #3a2a4d;
+    border-radius: 10px; overflow: hidden;
+  }
+  canvas { display: block; width: min(1280px, 96vw); height: auto; background: #1d5c2e; }
+  #help {
+    color: #e8d9b0; font-size: 14px; text-align: center; line-height: 1.6;
+    max-width: 960px; padding: 0 12px;
+  }
+  #help b { color: #ffb347; }
+  #help .keys { color: #9fd3ff; }
+</style>
+</head>
+<body>
+  <div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+  <div id="help">
+    <b>SENJA STRIKERS</b> — Merapi FC <span style="color:#ff6a4d">●</span> vs Samudra FC <span style="color:#4da6ff">●</span><br>
+    <span class="keys">WASD / Panah</span> gerak &nbsp;·&nbsp; <span class="keys">Spasi</span> oper &nbsp;·&nbsp; <span class="keys">X</span> tembak &nbsp;·&nbsp; <span class="keys">Klik mouse</span> tembak ke titik itu &nbsp;·&nbsp; <span class="keys">Shift</span> sprint &nbsp;·&nbsp; <span class="keys">R</span> main lagi &nbsp;·&nbsp; <span class="keys">P</span> jeda
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
